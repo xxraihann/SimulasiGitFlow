@@ -1,0 +1,14 @@
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\bin\Debug\net8.0\SimulasiGitFlow.exe
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\bin\Debug\net8.0\SimulasiGitFlow.deps.json
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\bin\Debug\net8.0\SimulasiGitFlow.runtimeconfig.json
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\bin\Debug\net8.0\SimulasiGitFlow.dll
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\bin\Debug\net8.0\SimulasiGitFlow.pdb
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.AssemblyInfoInputs.cache
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.AssemblyInfo.cs
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.csproj.CoreCompileInputs.cache
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.dll
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\refint\SimulasiGitFlow.dll
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.pdb
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\SimulasiGitFlow.genruntimeconfig.cache
+C:\praktikum konstruksi\SimulasiGitFlow\SimulasiGitFlow\obj\Debug\net8.0\ref\SimulasiGitFlow.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\praktikum konstruksi\\SimulasiGitFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4F2FD12-AABE-486E-AFA7-10C16ABDAD01}|SimulasiGitFlow\\SimulasiGitFlow.csproj|c:\\praktikum konstruksi\\simulasigitflow\\simulasigitflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4F2FD12-AABE-486E-AFA7-10C16ABDAD01}|SimulasiGitFlow\\SimulasiGitFlow.csproj|solutionrelative:simulasigitflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 184,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\praktikum konstruksi\\SimulasiGitFlow\\SimulasiGitFlow\\Program.cs",
+              "RelativeDocumentMoniker": "SimulasiGitFlow\\Program.cs",
+              "ToolTip": "C:\\praktikum konstruksi\\SimulasiGitFlow\\SimulasiGitFlow\\Program.cs",
+              "RelativeToolTip": "SimulasiGitFlow\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA1wBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:24:30.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
